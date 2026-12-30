@@ -199,7 +199,7 @@
       "cheerio": "=1.0.0-rc.12"
     },
     "@swagger-api/apidom-reference": {
-      "minimatch": "=11.0.15"
+      "minimatch": "=11.0.25"
     },
     "swagger-client": {
       "neotraverse": "=1.0.2"
